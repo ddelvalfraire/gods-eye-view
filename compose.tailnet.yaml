@@ -2,6 +2,8 @@ services:
   gods-eye-view:
     build: .
     restart: unless-stopped
+    mem_limit: 2g
+    memswap_limit: 2g
     environment:
       GEV_ALLOWED_HOSTS: ${GEV_ALLOWED_HOSTS}
       GEV_KEY_SETUP_TRUSTED_PEERS: none
